@@ -1,0 +1,144 @@
+{
+  "clubs": [
+
+    {
+      "name": "الأهلي",
+      "country": "مصر",
+      "leagueTitles": 45,
+      "cupTitles": 39,
+      "africaTitles": 12
+    },
+
+    {
+      "name": "الزمالك",
+      "country": "مصر",
+      "leagueTitles": 14,
+      "cupTitles": 29,
+      "africaTitles": 5
+    },
+
+    {
+      "name": "الإسماعيلي",
+      "country": "مصر",
+      "leagueTitles": 3,
+      "cupTitles": 2,
+      "africaTitles": 1
+    },
+
+    {
+      "name": "المقاولون العرب",
+      "country": "مصر",
+      "leagueTitles": 1,
+      "cupTitles": 3,
+      "africaTitles": 1
+    },
+
+
+    {
+      "name": "الترجي الرياضي التونسي",
+      "country": "تونس",
+      "leagueTitles": 33,
+      "cupTitles": 15,
+      "africaTitles": 4
+    },
+
+    {
+      "name": "النادي الإفريقي",
+      "country": "تونس",
+      "leagueTitles": 13,
+      "cupTitles": 13,
+      "africaTitles": 1
+    },
+
+    {
+      "name": "النجم الساحلي",
+      "country": "تونس",
+      "leagueTitles": 11,
+      "cupTitles": 10,
+      "africaTitles": 3
+    },
+
+    {
+      "name": "النادي الصفاقسي",
+      "country": "تونس",
+      "leagueTitles": 8,
+      "cupTitles": 6,
+      "africaTitles": 3
+    },
+
+
+    {
+      "name": "الوداد الرياضي",
+      "country": "المغرب",
+      "leagueTitles": 22,
+      "cupTitles": 9,
+      "africaTitles": 3
+    },
+
+    {
+      "name": "الرجاء الرياضي",
+      "country": "المغرب",
+      "leagueTitles": 13,
+      "cupTitles": 9,
+      "africaTitles": 3
+    },
+
+    {
+      "name": "الجيش الملكي",
+      "country": "المغرب",
+      "leagueTitles": 13,
+      "cupTitles": 12,
+      "africaTitles": 1
+    },
+
+    {
+      "name": "نهضة بركان",
+      "country": "المغرب",
+      "leagueTitles": 0,
+      "cupTitles": 3,
+      "africaTitles": 2
+    },
+
+
+    {
+      "name": "شبيبة القبائل",
+      "country": "الجزائر",
+      "leagueTitles": 14,
+      "cupTitles": 5,
+      "africaTitles": 2
+    },
+
+    {
+      "name": "شباب بلوزداد",
+      "country": "الجزائر",
+      "leagueTitles": 10,
+      "cupTitles": 9,
+      "africaTitles": 0
+    },
+
+    {
+      "name": "مولودية الجزائر",
+      "country": "الجزائر",
+      "leagueTitles": 8,
+      "cupTitles": 8,
+      "africaTitles": 0
+    },
+
+    {
+      "name": "وفاق سطيف",
+      "country": "الجزائر",
+      "leagueTitles": 8,
+      "cupTitles": 8,
+      "africaTitles": 2
+    },
+
+    {
+      "name": "اتحاد العاصمة",
+      "country": "الجزائر",
+      "leagueTitles": 8,
+      "cupTitles": 9,
+      "africaTitles": 1
+    }
+
+  ]
+}

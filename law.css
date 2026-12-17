@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #07111f, #123456);
+    color: white;
+    padding: 40px;
+}
+
+
+/* عنوان الصفحة */
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 40px;
+    color: #ffd700;
+}
+
+
+
+/* القوائم */
+
+select {
+
+    width: 300px;
+    padding: 15px;
+    margin: 10px;
+
+    border-radius: 15px;
+    border: none;
+
+    background: white;
+    color: #111;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+select:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+
+/* مكان الأندية */
+
+#clubs {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 40px;
+
+}
+
+
+
+/* كارت النادي */
+
+.club-card {
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+
+    transition: 0.4s;
+
+    animation: show 0.5s ease;
+
+}
+
+
+
+.club-card:hover {
+
+    transform: translateY(-10px) scale(1.03);
+
+    background: rgba(255,255,255,0.2);
+
+}
+
+
+
+/* اسم النادي */
+
+.club-card h2 {
+
+    color: #ffd700;
+
+    margin-bottom: 15px;
+
+    font-size: 25px;
+
+}
+
+
+
+/* الإنجازات */
+
+.club-card p {
+
+    line-height: 2;
+
+    color: #eee;
+
+    font-size: 17px;
+
+}
+
+
+
+/* حركة ظهور */
+
+@keyframes show {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* الموبايل */
+
+@media(max-width:600px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+
+    select{
+
+        width:100%;
+
+    }
+
+
+    h1{
+
+        font-size:32px;
+
+    }
+
+}
